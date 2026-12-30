@@ -1,6 +1,6 @@
 # BriefReady
 
-[Open BriefReady](https://briefready-pink-tau.vercel.app) · [Verified Round 2 source](https://github.com/Ahlam1011/BriefReady/tree/b8fe1ece4899c2c345b22a2a94f0858abf6be18a)
+[Open BriefReady](https://briefready-pink-tau.vercel.app) 
 
 **No Quote, No Confirmation.** NextUs · Nandana Krishnan and Ahlam Mohammed · Code of Duty Round 2
 
