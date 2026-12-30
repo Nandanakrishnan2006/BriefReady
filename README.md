@@ -11,7 +11,34 @@ BriefReady turns client requests into editable briefs with source quotations, de
 
 A client asks for a “modern website, quickly”. A developer needs to know which features are agreed, what “modern” means and when the site must launch. BriefReady keeps open questions visible when the team prepares a draft.
 
-## Round 2 features
+## Team & Contributions
+
+### Ahlam Mohammed — AI & Full-Stack Engineering Lead
+
+- Planned the product architecture and technical roadmap.
+- Integrated the Google Gemini API and optimised AI prompts.
+- Built the Advanced Requirement Classification Engine.
+- Developed Proof Mode and source evidence highlighting.
+- Built the **Assumption Firewall** to validate quotations against their sources.
+- Designed the user experience and developed the frontend.
+- Integrated APIs and optimised application performance.
+- Developed the Language & Clarity Inspector.
+- Managed the GitHub repository and deployed BriefReady to Vercel.
+- Delivered the technical presentation and demonstrated the product.
+  
+### Nandana Krishnan — AI & Software Engineering Lead
+
+- Designed the requirements intelligence and AI workflows.
+- Built the Intelligent Brief Generation Engine.
+- Developed the Either/Or Clarification Question Engine.
+- Built the Client Reply Loop and Project Readiness Engine.
+- Developed and integrated backend APIs.
+- Built frontend components and the interactive brief editor.
+- Implemented document processing and information extraction.
+- Evaluated AI outputs and handled security and quality assurance.
+- Wrote the technical documentation and demonstrated the product.
+
+## Phase 2 features
 
 - **Proof Mode** highlights the original passage in a request, document or reply.
 - **Assumption Firewall** checks each quotation in its stated source and keeps unsupported claims out of confirmed scope. Review the interpretation before sharing.
