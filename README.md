@@ -3,6 +3,8 @@
 [Open BriefReady](https://briefready-pink-tau.vercel.app) 
 
 **No Quote, No Confirmation.** NextUs · Nandana Krishnan and Ahlam Mohammed · Code of Duty Round 2
+<img width="1907" height="1196" alt="image" src="https://github.com/user-attachments/assets/eef1dcc2-4e7a-47b2-b1d8-5aa1a189c0c5" />
+
 
 BriefReady turns client requests into editable briefs with source quotations, deliverables and prioritised questions. The UI runs without a login. The operator supplies credentials once on the server.
 
