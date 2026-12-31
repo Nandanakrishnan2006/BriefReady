@@ -53,13 +53,54 @@ Next.js serves the workspace and two Node.js POST routes. Both routes share prov
 
 ## Getting started
 
-Use Node.js 24 and npm. The audited checkout used Node 24.9.0 and npm 11.6.0. Run these commands from the repository root in PowerShell.
+**Requirements:** Node.js 24, npm and a Gemini API key from [Google AI Studio](https://aistudio.google.com/apikey).
 
-```powershell
-npm.cmd ci
-if (!(Test-Path .env.local)) { Copy-Item .env.example .env.local }
-npm.cmd run dev
-```
+1. Install the dependencies:
+
+   ```bash
+   npm install
+   ```
+   or, if PowerShell blocks scripts:
+   ```bash
+   npm.cmd install
+   ```
+
+2. Create your environment file (skip this if you already have one):
+
+   ```bash
+   # Windows
+   copy .env.example .env.local
+
+   # macOS / Linux
+   cp .env.example .env.local
+   ```
+
+3. Make sure everything from `.env.example` is in `.env.local` (copy and paste it if the file is empty). Then add your API key **only in `.env.local`**:
+
+   ```env
+   LLM_API_KEY=your_api_key_here
+   ```
+   Replace the existing `LLM_API_KEY` line instead of adding a second one. Never put your real key in `.env.example`.
+
+4. Start the app:
+
+   ```bash
+   npm run dev
+   ```
+
+   or, if PowerShell blocks scripts:
+
+   ```bash
+   npm.cmd run dev
+   ```
+
+5. Open http://localhost:3000.
+
+**Notes**
+- Keep `LLM_PROVIDER=gemini` and `LLM_MODEL=gemini-3.5-flash-lite`.
+- Never commit your API key or put it in a `NEXT_PUBLIC` variable.
+- Without a key, only the three sample requests work.
+- OpenAI is optional and needs its own provider, model and key settings.
 
 Set LLM_API_KEY privately in .env.local using a key from [Google AI Studio](https://aistudio.google.com/api-keys), then restart the server and visit http://localhost:3000. Keep LLM_PROVIDER=gemini and LLM_MODEL=gemini-3.5-flash-lite. Never put the key in a NEXT_PUBLIC variable, source, screenshots or client messages. Without configuration only the three labelled local samples are available. The live badge checks configuration presence. A successful fresh analysis checks connectivity.
 
